@@ -1,0 +1,49 @@
+/* Estilo baseado nas Figuras 1 a 3 do projeto: cabeçalho azul, menu lateral claro, cartões com borda colorida */
+:root { --azul:#1d4ed8; --azul-esc:#1e3a8a; --fundo:#eef2f9; --lado:#e3e9f4; --card:#fff; --tx:#14213d; --mut:#6b7a94; --bd:#dbe3f0;
+  --am:#d97706; --am-bg:#fef3c7; --az-bg:#dbeafe; --vd:#15803d; --vd-bg:#dcfce7; --verm:#b91c1c }
+* { box-sizing:border-box }
+body { margin:0; background:var(--fundo); color:var(--tx); font:15px/1.45 "Inter","Segoe UI",system-ui,sans-serif }
+h1 { font-size:22px; color:var(--azul-esc); margin:0 }
+h2 { font-size:16px; color:var(--azul-esc); margin:22px 0 10px }
+h3 { font-size:14px; color:var(--azul-esc); margin:14px 0 6px }
+.sub,small { color:var(--mut) } .sub { margin:2px 0 14px; font-size:13px }
+.app { min-height:100vh; display:grid; grid-template-columns:200px 1fr; grid-template-rows:56px 1fr; grid-template-areas:"h h" "a m" }
+header { grid-area:h; background:linear-gradient(90deg,var(--azul-esc),#2563eb); color:#fff; display:flex; align-items:center; justify-content:space-between; padding:0 20px }
+.logo { font-size:18px; display:flex; align-items:center; gap:8px } .logo b { font-weight:800 }
+.logo-ico { background:#fff; color:var(--azul); width:26px; height:26px; border-radius:7px; display:grid; place-items:center; font-size:14px }
+.user { display:flex; align-items:center; gap:10px; font-size:13px }
+.avatar { background:#fff; color:var(--azul); width:26px; height:26px; border-radius:50%; display:grid; place-items:center; font-weight:700 }
+.sair { background:rgba(255,255,255,.18); color:#fff; border:0; border-radius:8px; padding:5px 10px; cursor:pointer }
+aside { grid-area:a; background:var(--lado); padding:16px 12px; display:flex; flex-direction:column; gap:6px }
+aside button { text-align:left; background:none; border:0; border-left:3px solid transparent; border-radius:8px; padding:9px 12px; font:inherit; color:var(--mut); cursor:pointer }
+aside button.on { background:#fff; color:var(--azul-esc); font-weight:600; border-left-color:var(--azul) }
+main { grid-area:m; padding:24px; max-width:900px; width:100% }
+.card { background:var(--card); border:1px solid var(--bd); border-radius:12px; padding:16px; margin-bottom:12px }
+.kpis { display:grid; grid-template-columns:repeat(3,1fr); gap:12px }
+.kpi { background:var(--card); border-radius:12px; border:1px solid var(--bd); border-top:4px solid; padding:14px; display:flex; flex-direction:column }
+.kpi b { font-size:30px; line-height:1.2 } .kpi.a { border-top-color:var(--am) } .kpi.a b { color:var(--am) }
+.kpi.e { border-top-color:var(--azul) } .kpi.e b { color:var(--azul) } .kpi.r { border-top-color:var(--vd) } .kpi.r b { color:var(--vd) }
+.linha { display:flex; align-items:center; gap:12px; background:var(--card); border:1px solid var(--bd); border-radius:10px; padding:11px 14px; margin-bottom:8px; cursor:pointer }
+.linha:hover { border-color:var(--azul) } .linha .n { font-weight:700; color:var(--azul-esc) } .t { flex:1; display:flex; flex-direction:column } .t small { font-size:12px }
+.badge { font-size:12px; font-weight:600; padding:3px 12px; border-radius:999px; white-space:nowrap }
+.badge.aberto { background:var(--am-bg); color:var(--am) } .badge.em_atendimento { background:var(--az-bg); color:var(--azul) } .badge.resolvido { background:var(--vd-bg); color:var(--vd) }
+label { display:block; font-size:13px; font-weight:600; margin:12px 0 4px; color:var(--azul-esc) }
+input,select,textarea { width:100%; font:inherit; color:var(--tx); background:#fff; border:1px solid var(--bd); border-radius:8px; padding:9px 11px }
+input:focus,select:focus,textarea:focus { outline:2px solid var(--az-bg); border-color:var(--azul) }
+textarea { min-height:84px; resize:vertical }
+.btn { margin-top:14px; background:var(--azul); color:#fff; border:0; border-radius:8px; padding:10px 20px; font:inherit; font-weight:600; cursor:pointer }
+.btn.sec { background:var(--azul-esc) } .btn.ok { background:var(--vd) }
+.link { background:none; border:0; color:var(--azul); cursor:pointer; font:inherit; padding:4px 0; margin-top:8px }
+.erro { color:var(--verm); font-size:13px; margin:10px 0 0 }
+.filtros { display:grid; grid-template-columns:1fr 200px; gap:8px; margin:12px 0 }
+.cab { display:flex; justify-content:space-between; align-items:flex-start; gap:10px; margin-top:6px } .meta { font-size:13px; color:var(--mut) }
+.hist { list-style:none; margin:0; padding:0 0 0 14px; border-left:2px solid var(--bd) } .hist li { margin-bottom:8px } .hist b { margin-right:8px; color:var(--azul-esc) }
+.ur { display:flex; align-items:center; gap:12px; padding:8px 0; border-bottom:1px solid var(--bd) } .ur:last-child { border:0 } .ur select { width:160px }
+.auth { min-height:100vh; display:grid; place-items:center; background:linear-gradient(160deg,var(--azul-esc),#2563eb) ; padding:16px }
+.auth .card { width:100%; max-width:400px; padding:26px } .logo.big { color:var(--azul-esc); font-size:24px; justify-content:center } .logo.big .logo-ico { background:var(--azul); color:#fff }
+.auth .btn { width:100% } .auth .link { width:100%; text-align:center } .auth .sub { text-align:center }
+@media (max-width:700px) {
+  .app { grid-template-columns:1fr; grid-template-rows:56px auto 1fr; grid-template-areas:"h" "a" "m" }
+  aside { flex-direction:row; overflow-x:auto; padding:8px } aside button { white-space:nowrap; border-left:0; border-bottom:3px solid transparent }
+  aside button.on { border-bottom-color:var(--azul) } main { padding:16px } .user span:nth-child(2) { display:none } .filtros { grid-template-columns:1fr } .kpi b { font-size:24px }
+}
