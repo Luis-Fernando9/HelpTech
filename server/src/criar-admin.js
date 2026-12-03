@@ -14,3 +14,4 @@ await one(
 );
 console.log('Administrador pronto:', ADMIN_EMAIL);
 await pool.end();
+
